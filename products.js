@@ -1,6 +1,6 @@
 // Paste your Razorpay Payment Page link between the quotes
 const PAY_LINK = "";
-const EMAIL = "your-email@example.com";
+const EMAIL = "coderedofficialstorehq@gmail.com";
 
 // Photos: name them like lemon1.jpg, lemon2.jpg (up to 4 per tee)
 const pic = n => [1,2,3,4].map(i => n + i + ".jpg");
