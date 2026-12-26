@@ -1,5 +1,5 @@
 // Paste your Razorpay Payment Page link between the quotes
-const PAY_LINK = "";
+const PAY_LINK = "https://rzp.io/rzp/Mg1OlYI";
 const EMAIL = "coderedofficialstorehq@gmail.com";
 
 // Photos: name them like lemon1.jpg, lemon2.jpg (up to 4 per tee)
